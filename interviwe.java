@@ -8,7 +8,7 @@ I’m a quick learner, and I’m looking for an opportunity to start my career, 
 
 "What is the difference between StringBuilder and StringBuffer?"
   
-=>"Both are mutable classes used for modifying strings. StringBuilder is not synchronized, 
+=>"Both are mutable classes used for modifying strings. StringBuilder is not synchronized(it is a keyword in Java used to make a method or block thread-safe.), 
   so it generally provides better performance in single-threaded environments. 
   StringBuffer is synchronized and thread-safe, so it is suitable when multiple threads access the same mutable string object."
 
