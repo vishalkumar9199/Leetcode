@@ -15,7 +15,7 @@ public class RomanToInteger{
         int result=0;
         int n=s.length();
 
-        for(int i=0;i<s.length();i++){
+        for(int i=0;i<n;i++){
             int value=map.get(s.charAt(i));
 
             if(i<n-1 && value<map.get(s.charAt(i+1))){
